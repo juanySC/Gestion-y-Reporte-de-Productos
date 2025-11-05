@@ -1,0 +1,3 @@
+A,ALIMENTO,Pan Molde,25.0
+B,ELECTRONICO,Audifonos,150.0
+C,ALIMENTO,Leche,10.0

@@ -1,0 +1,9 @@
+REPORTE INVENTARIO
+
+Cantidad total: 3
+Total ALIMENTO: Q36.75
+Total ELECTRONICO: Q218.00
+Detalle:
+- A Pan Molde -> Q26.25
+- B Audifonos -> Q218.00
+- C Leche -> Q10.50
